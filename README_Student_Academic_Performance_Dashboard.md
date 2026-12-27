@@ -105,7 +105,7 @@ A suggested GitHub repository structure:
 student-academic-performance-dashboard/
 │
 ├── README.md
-├── dashboard.png
+├── Dashboard.png
 ├── Student_Dashboard.pbix
 └── dataset/
     └── student_data.xlsx
@@ -151,8 +151,8 @@ records.
 
 ## Author
 
-**Your Name**\
-Add your LinkedIn profile or portfolio link here.
+**Keya Karmakar*\
+
 
 ------------------------------------------------------------------------
 
