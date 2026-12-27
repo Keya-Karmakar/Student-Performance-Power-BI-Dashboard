@@ -107,9 +107,11 @@ student-academic-performance-dashboard/
 │
 ├── README.md
 ├── Dashboard.png
-├── Student_Dashboard.pbix
-└── dataset/
-    └── student_data.xlsx
+├── Student_Data.pbix
+└── Dataset/
+    ├── Student_Performance.xlsx
+    ├── Course.xlsx
+    └── Teacher.xlsx
 ```
 
 Keep only the files you are actually sharing. Do not include private
